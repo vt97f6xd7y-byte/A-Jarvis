@@ -268,28 +268,6 @@
   "youtube_id": "XrL0uP0phfE"
  },
  {
-  "id": "peanut_begging",
-  "streamer": "theburntpeanut",
-  "gta": true,
-  "title": "TheBurntPeanut was BEGGING 😭 GTA 6 #Shorts",
-  "desc": "\"Please, I'm begging you, please!\"\nClip from TheBurntPeanut's stream on Twitch: twitch.tv/theburntpeanut\n#Shorts #TwitchClips #TheBurntPeanut #GTA6 #GTAVI",
-  "file": "queue/peanut_begging.mp4",
-  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/peanut_begging.mp4",
-  "posted": null,
-  "youtube_id": null
- },
- {
-  "id": "peanut_new_wife",
-  "streamer": "theburntpeanut",
-  "gta": true,
-  "title": "TheBurntPeanut needs a new wife in GTA 6 💀 #Shorts",
-  "desc": "\"Now we gotta find a new wife. Oh, and get the bag?\"\nClip from TheBurntPeanut's stream on Twitch: twitch.tv/theburntpeanut\n#Shorts #TwitchClips #TheBurntPeanut #GTA6 #GTAVI",
-  "file": "queue/peanut_new_wife.mp4",
-  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/peanut_new_wife.mp4",
-  "posted": null,
-  "youtube_id": null
- },
- {
   "id": "lacy_autosave",
   "streamer": "lacy",
   "gta": true,
@@ -308,6 +286,17 @@
   "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/lacy_agers_deal.mp4",
   "title": "Lacy reveals Agers' $180,000 deal 😳 #Shorts",
   "desc": "Plus Super Bowl tickets, travel and an apartment. Lacy is going all in.\nClip from Lacy's stream on Twitch: twitch.tv/lacy\n#Shorts #TwitchClips #Lacy",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "ronaldo_gonna_fall",
+  "streamer": "stableronaldo",
+  "gta": false,
+  "file": "queue/ronaldo_gonna_fall.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/ronaldo_gonna_fall.mp4",
+  "title": "StableRonaldo could NOT get up 😭 #Shorts",
+  "desc": "\"I'm gonna fall! I couldn't push myself up!\"\nClip from StableRonaldo's stream on Twitch: twitch.tv/stableronaldo\n#Shorts #TwitchClips #StableRonaldo",
   "posted": null,
   "youtube_id": null
  },
@@ -389,6 +378,72 @@
   "youtube_id": null
  },
  {
+  "id": "kai_car_stolen",
+  "streamer": "kaicenat",
+  "gta": true,
+  "file": "queue/kai_car_stolen.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/kai_car_stolen.mp4",
+  "title": "Kai Cenat steals a car and BEGS them not to call the cops 😭 GTA 6 #Shorts",
+  "desc": "\"Don't call the cops, boy!\"\nClip from Kai Cenat's stream on Twitch: twitch.tv/kaicenat\n#Shorts #TwitchClips #KaiCenat #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "kai_wrong_way",
+  "streamer": "kaicenat",
+  "gta": true,
+  "file": "queue/kai_wrong_way.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/kai_wrong_way.mp4",
+  "title": "Kai Cenat went the WRONG WAY in GTA 6 💀 #Shorts",
+  "desc": "\"Yo, what the... who did that?\"\nClip from Kai Cenat's stream on Twitch: twitch.tv/kaicenat\n#Shorts #TwitchClips #KaiCenat #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "kai_bridge_jump",
+  "streamer": "kaicenat",
+  "gta": true,
+  "file": "queue/kai_bridge_jump.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/kai_bridge_jump.mp4",
+  "title": "Kai Cenat jumped off a bridge to escape the cops in GTA 6 😭 #Shorts",
+  "desc": "It did not go how he planned.\nClip from Kai Cenat's stream on Twitch: twitch.tv/kaicenat\n#Shorts #TwitchClips #KaiCenat #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "kai_you_and_me",
+  "streamer": "kaicenat",
+  "gta": true,
+  "file": "queue/kai_you_and_me.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/kai_you_and_me.mp4",
+  "title": "Kai Cenat watches Jason and Lucia's big moment in GTA 6 #Shorts",
+  "desc": "\"It's you and me. It's just you and me.\"\nClip from Kai Cenat's stream on Twitch: twitch.tv/kaicenat\n#Shorts #TwitchClips #KaiCenat #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "peanut_begging",
+  "streamer": "theburntpeanut",
+  "gta": true,
+  "title": "TheBurntPeanut was BEGGING 😭 GTA 6 #Shorts",
+  "desc": "\"Please, I'm begging you, please!\"\nClip from TheBurntPeanut's stream on Twitch: twitch.tv/theburntpeanut\n#Shorts #TwitchClips #TheBurntPeanut #GTA6 #GTAVI",
+  "file": "queue/peanut_begging.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/peanut_begging.mp4",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "peanut_new_wife",
+  "streamer": "theburntpeanut",
+  "gta": true,
+  "title": "TheBurntPeanut needs a new wife in GTA 6 💀 #Shorts",
+  "desc": "\"Now we gotta find a new wife. Oh, and get the bag?\"\nClip from TheBurntPeanut's stream on Twitch: twitch.tv/theburntpeanut\n#Shorts #TwitchClips #TheBurntPeanut #GTA6 #GTAVI",
+  "file": "queue/peanut_new_wife.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/peanut_new_wife.mp4",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
   "id": "caseoh_unaware",
   "streamer": "caseoh_",
   "gta": false,
@@ -418,6 +473,39 @@
   "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/peanut_red_mist.mp4",
   "title": "TheBurntPeanut barely survives in Rob Run 😭 #Shorts",
   "desc": "\"It's still in here. I'm good. I'm good.\"\nClip from TheBurntPeanut's stream on Twitch: twitch.tv/theburntpeanut\n#Shorts #TwitchClips #TheBurntPeanut",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "caseoh_bridge",
+  "streamer": "caseoh_",
+  "gta": true,
+  "file": "queue/caseoh_bridge.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/caseoh_bridge.mp4",
+  "title": "CaseOh's bridge countdown backfired in GTA 6 💀 #Shorts",
+  "desc": "\"Y'all wanna play the throw stuff off the bridge game? Let's play it.\"\nClip from CaseOh's stream on Twitch: twitch.tv/caseoh_\n#Shorts #TwitchClips #CaseOh #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "xqc_muay_thai",
+  "streamer": "xqc",
+  "gta": true,
+  "file": "queue/xqc_muay_thai.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/xqc_muay_thai.mp4",
+  "title": "xQc shows off his $50,000 Muay Thai training in GTA 6 💀 #Shorts",
+  "desc": "\"You're about to see what $50,000 Muay Thai training feels like!\" It did not go well.\nClip from xQc's stream on Twitch: twitch.tv/xqc\n#Shorts #TwitchClips #xQc #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "xqc_helicopter",
+  "streamer": "xqc",
+  "gta": true,
+  "file": "queue/xqc_helicopter.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/xqc_helicopter.mp4",
+  "title": "xQc was SO confident in the helicopter... GTA 6 😭 #Shorts",
+  "desc": "Mission failed.\nClip from xQc's stream on Twitch: twitch.tv/xqc\n#Shorts #TwitchClips #xQc #GTA6 #GTAVI",
   "posted": null,
   "youtube_id": null
  }
