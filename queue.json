@@ -323,6 +323,28 @@
   "youtube_id": "KQhp5aXQNzE"
  },
  {
+  "id": "lacy_nfl_rant",
+  "streamer": "lacy",
+  "gta": false,
+  "file": "queue/lacy_nfl_rant.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/lacy_nfl_rant.mp4",
+  "title": "Lacy goes OFF about the NFL coach 😭 #Shorts",
+  "desc": "\"He's gone bonkers. How come no one's saying he's wrong?\"\nClip from Lacy's stream on Twitch: twitch.tv/lacy\n#Shorts #TwitchClips #Lacy",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "ronaldo_ferrari",
+  "streamer": "stableronaldo",
+  "gta": false,
+  "file": "queue/ronaldo_ferrari.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/ronaldo_ferrari.mp4",
+  "title": "StableRonaldo spots a wide body Ferrari and loses it 🏎️ #Shorts",
+  "desc": "\"Rev it! Let me hear it!\"\nClip from StableRonaldo's stream on Twitch: twitch.tv/stableronaldo\n#Shorts #TwitchClips #StableRonaldo",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
   "id": "kai_vs_speed_million",
   "streamer": "kaicenat",
   "gta": true,
