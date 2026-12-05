@@ -433,6 +433,28 @@
   "youtube_id": "vmlW_uULmIw"
  },
  {
+  "id": "lacy_bird_plane",
+  "streamer": "lacy",
+  "gta": true,
+  "file": "queue/lacy_bird_plane.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/lacy_bird_plane.mp4",
+  "title": "A bird took down Lacy's plane in GTA 6 😭 #Shorts",
+  "desc": "\"Can I just kill a bird in the air bro? The bird messed me up.\"\nClip from Lacy's stream on Twitch: twitch.tv/lacy\n#Shorts #TwitchClips #Lacy #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "kai_crash_drive",
+  "streamer": "kaicenat",
+  "gta": true,
+  "file": "queue/kai_crash_drive.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/kai_crash_drive.mp4",
+  "title": "Kai Cenat's crazy GTA 6 drive ends in a CRASH 💥 #Shorts",
+  "desc": "Full speed through Vice City... until it wasn't.\nClip from Kai Cenat's stream on Twitch: twitch.tv/kaicenat\n#Shorts #TwitchClips #KaiCenat #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
   "id": "kai_ps5_room",
   "streamer": "kaicenat",
   "gta": false,
@@ -594,6 +616,39 @@
   "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/caseoh_wrapped.mp4",
   "title": "CaseOh's Spotify Wrapped top songs are NOT normal 😭 #Shorts",
   "desc": "\"Unironically, my top 100 songs.\"\nClip from CaseOh's stream on Twitch: twitch.tv/caseoh_\n#Shorts #TwitchClips #CaseOh",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "xqc_cheaters",
+  "streamer": "xqc",
+  "gta": false,
+  "file": "queue/xqc_cheaters.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/xqc_cheaters.mp4",
+  "title": "xQc has a message for cheaters 😤 #Shorts",
+  "desc": "\"You're not cheating the game. You're cheating yourself.\"\nClip from xQc's stream on Twitch: twitch.tv/xqc\n#Shorts #TwitchClips #xQc",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "xqc_propeller",
+  "streamer": "xqc",
+  "gta": true,
+  "file": "queue/xqc_propeller.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/xqc_propeller.mp4",
+  "title": "xQc's GTA 6 propeller fight got WILD 😳 #Shorts",
+  "desc": "\"Get down for the propeller!\"\nClip from xQc's stream on Twitch: twitch.tv/xqc\n#Shorts #TwitchClips #xQc #GTA6 #GTAVI",
+  "posted": null,
+  "youtube_id": null
+ },
+ {
+  "id": "peanut_war",
+  "streamer": "theburntpeanut",
+  "gta": false,
+  "file": "queue/peanut_war.mp4",
+  "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/peanut_war.mp4",
+  "title": "TheBurntPeanut declares war in Rob Run 😤 #Shorts",
+  "desc": "\"You know what? I should go raid these guys!\"\nClip from TheBurntPeanut's stream on Twitch: twitch.tv/theburntpeanut\n#Shorts #TwitchClips #TheBurntPeanut",
   "posted": null,
   "youtube_id": null
  }
