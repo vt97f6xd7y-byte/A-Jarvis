@@ -15,7 +15,7 @@ https://youtube.com/shorts/-YZsGongOo0   Lacy reveals Agers' $180,000 deal 😳 
 https://youtube.com/shorts/ZxAbuA9Vrqg   Lacy's GTA 6 didn't autosave... back to 61% after 90 hours 😭 (2026-12-02)
 https://youtube.com/shorts/FApbNjF-cyI   Lacy goes OFF about the NFL coach 😭 (2026-12-04)
 
-## Kai Cenat GTA 6 pool
+## Kai Cenat GTA 6 pool (looks closed, check before submitting)
 https://youtube.com/shorts/5PRUtILu_3w   Kai Cenat had NO idea who did this in GTA 6 😭 (2026-11-27)
 https://youtube.com/shorts/eainfpfAEL8   Kai Cenat was NOT ready for this GTA 6 scene 😳 (2026-11-28)
 https://youtube.com/shorts/njATAMmj2n0   Kai Cenat's reaction to the GTA 6 ending 😱 (2026-11-28)
@@ -26,6 +26,11 @@ https://youtube.com/shorts/KQhp5aXQNzE   Kai Cenat inside the GTA 6 bank vault �
 https://youtube.com/shorts/6kERvp5Dgxk   Kai Cenat escaping the cops in an EXCAVATOR 😭 GTA 6 (2026-12-04)
 https://youtube.com/shorts/NH2DAQVzCWs   Kai Cenat vs IShowSpeed: first to a million in GTA 6 💰 (2026-12-04)
 https://youtube.com/shorts/jdMJrU1A0C0   Kai Cenat's GTA 6 escape went SO wrong 😭 (2026-12-04)
+https://youtube.com/shorts/2-VjlurotXM   Kai Cenat goes off on this freestyle 🔥 (2026-12-05)
+https://youtube.com/shorts/_ak_mCi__XY   Kai Cenat escapes by plane with $66,000 in GTA 6 ✈️ (2026-12-05)
+https://youtube.com/shorts/p99BEtvpTso   Kai Cenat can't believe how much Ted made in GTA 6 😭 (2026-12-05)
+https://youtube.com/shorts/vmlW_uULmIw   Kai Cenat gets a flat in the middle of a GTA 6 chase 😭 (2026-12-05)
+https://youtube.com/shorts/zQ7HWBblOLo   Kai Cenat's GTA 6 chopper shootout got CRAZY 🚁 (2026-12-05)
 
 ## StableRonaldo / CORE pools
 https://youtube.com/shorts/owdyTowxYWQ   StableRonaldo gives him ONE kick "so he feels the pain" 💀 (2026-11-28)
@@ -36,7 +41,7 @@ https://youtube.com/shorts/bfAvXsrdDDM   StableRonaldo beats up Neon in GTA 6 �
 https://youtube.com/shorts/Cv9fc8avIks   StableRonaldo could NOT get up 😭 (2026-12-02)
 https://youtube.com/shorts/shuDy0fveH8   StableRonaldo spots a wide body Ferrari and loses it 🏎️ (2026-12-04)
 
-## No campaign yet (CaseOh, xQc)
+## No campaign yet (CaseOh, xQc, Peanut)
 https://youtube.com/shorts/_6JNwP_8nbY   CaseOh finds out what Kyle has been up to in GTA 6 💀 (2026-11-28)
 https://youtube.com/shorts/1o9bZzyHfcQ   xQc beat GTA 6 in 62 hours. Here's his rating (2026-11-28)
 https://youtube.com/shorts/UgmBEpP9z7w   CaseOh cooked them in GTA 6 🔥 (2026-11-28)
