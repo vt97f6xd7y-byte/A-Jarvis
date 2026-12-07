@@ -15,6 +15,7 @@ https://youtube.com/shorts/ZxAbuA9Vrqg   Lacy's GTA 6 didn't autosave... back to
 https://youtube.com/shorts/-YZsGongOo0   Lacy reveals Agers' $180,000 deal 😳 (2026-12-02)
 https://youtube.com/shorts/FApbNjF-cyI   Lacy goes OFF about the NFL coach 😭 (2026-12-04)
 https://youtube.com/shorts/Klc7prIl6Gw   A bird took down Lacy's plane in GTA 6 😭 (2026-12-06)
+https://youtube.com/shorts/GOIvxx8BG3U   Does Lucia survive this? Lacy panics in GTA 6 😭 (2026-12-07)
 
 ## Kai Cenat GTA 6 pool (looks closed, check before submitting)
 https://youtube.com/shorts/5PRUtILu_3w   Kai Cenat had NO idea who did this in GTA 6 😭 (2026-11-27)
@@ -36,6 +37,8 @@ https://youtube.com/shorts/1E0VkyOYJTg   Kai Cenat's crazy GTA 6 drive ends in a
 https://youtube.com/shorts/_Ohn7lg0eE0   Kai Cenat's room is FULL of PS5s for GTA 6 🎮 (2026-12-06)
 https://youtube.com/shorts/DgswzIWgqaM   Kai Cenat steals a car and BEGS them not to call the cops 😭 GTA 6 (2026-12-06)
 https://youtube.com/shorts/eh4KAAYpEuo   Kai Cenat went the WRONG WAY in GTA 6 💀 (2026-12-06)
+https://youtube.com/shorts/mp6vQxppZac   Kai Cenat jumped off a bridge to escape the cops in GTA 6 😭 (2026-12-07)
+https://youtube.com/shorts/6FM1JZ5J-T4   Kai Cenat watches Jason and Lucia's big moment in GTA 6 (2026-12-07)
 
 ## StableRonaldo / CORE pools
 https://youtube.com/shorts/owdyTowxYWQ   StableRonaldo gives him ONE kick "so he feels the pain" 💀 (2026-11-28)
@@ -55,3 +58,5 @@ https://youtube.com/shorts/p4maqHfAmFE   CaseOh was SO stressed in this GTA 6 ge
 https://youtube.com/shorts/UkzvSzBlzos   CaseOh vs the cops: "You better not snitch" 💀 GTA 6 (2026-11-29)
 https://youtube.com/shorts/e5QEHdyRnbU   xQc says GTA 6's world won't be matched for DECADES (2026-11-30)
 https://youtube.com/shorts/sjfR2x82ey4   xQc explains the GTA 6 endings (2026-11-30)
+https://youtube.com/shorts/1RrvIDuSx4g   TheBurntPeanut was BEGGING 😭 GTA 6 (2026-12-07)
+https://youtube.com/shorts/K0T63ofPa5k   TheBurntPeanut needs a new wife in GTA 6 💀 (2026-12-07)
