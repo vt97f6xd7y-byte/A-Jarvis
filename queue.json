@@ -543,6 +543,28 @@
     "youtube_id": "K0T63ofPa5k"
   },
   {
+    "id": "ronaldo_fn_season",
+    "streamer": "stableronaldo",
+    "gta": false,
+    "file": "queue/ronaldo_fn_season.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/ronaldo_fn_season.mp4",
+    "title": "StableRonaldo jumps into the new Fortnite season #Shorts",
+    "desc": "\"You guys want a 3v3?\"\nClip from StableRonaldo's stream on Twitch: twitch.tv/stableronaldo\n#Shorts #TwitchClips #StableRonaldo #Fortnite",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
+    "id": "kai_290k",
+    "streamer": "kaicenat",
+    "gta": true,
+    "file": "queue/kai_290k.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/kai_290k.mp4",
+    "title": "Kai Cenat hits $290,000 in GTA 6 and gets GREEDY 😭 #Shorts",
+    "desc": "\"I got 290,000 dollars, chat. Now I'm gonna be greedy.\"\nClip from Kai Cenat's stream on Twitch: twitch.tv/kaicenat\n#Shorts #TwitchClips #KaiCenat #GTA6 #GTAVI",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
     "id": "caseoh_unaware",
     "streamer": "caseoh_",
     "gta": false,
@@ -682,6 +704,28 @@
     "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/xqc_tazed.mp4",
     "title": "xQc gets TAZED by the cops in GTA 6 😭 #Shorts",
     "desc": "\"I haven't gotten caught in, like, ever.\"\nClip from xQc's stream on Twitch: twitch.tv/xqc\n#Shorts #TwitchClips #xQc #GTA6 #GTAVI",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
+    "id": "caseoh_deer",
+    "streamer": "caseoh_",
+    "gta": true,
+    "file": "queue/caseoh_deer.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/caseoh_deer.mp4",
+    "title": "CaseOh ran over a deer at 60 in GTA 6 💀 #Shorts",
+    "desc": "\"Is this dangerous? This looks a little dangerous.\"\nClip from CaseOh's stream on Twitch: twitch.tv/caseoh_\n#Shorts #TwitchClips #CaseOh #GTA6 #GTAVI",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
+    "id": "xqc_cow_chase",
+    "streamer": "xqc",
+    "gta": true,
+    "file": "queue/xqc_cow_chase.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/xqc_cow_chase.mp4",
+    "title": "A cow ruined xQc's police chase in GTA 6 😭 #Shorts",
+    "desc": "\"No, no, no, not me!\"\nClip from xQc's stream on Twitch: twitch.tv/xqc\n#Shorts #TwitchClips #xQc #GTA6 #GTAVI",
     "posted": null,
     "youtube_id": null
   }
