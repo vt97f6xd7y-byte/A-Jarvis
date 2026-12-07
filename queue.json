@@ -488,6 +488,17 @@
     "youtube_id": "eh4KAAYpEuo"
   },
   {
+    "id": "lacy_run_lou",
+    "streamer": "lacy",
+    "gta": true,
+    "file": "queue/lacy_run_lou.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/lacy_run_lou.mp4",
+    "title": "Does Lucia survive this? Lacy panics in GTA 6 😭 #Shorts",
+    "desc": "\"Run, Lou! RUN!\"\nClip from Lacy's stream on Twitch: twitch.tv/lacy\n#Shorts #TwitchClips #Lacy #GTA6 #GTAVI",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
     "id": "kai_bridge_jump",
     "streamer": "kaicenat",
     "gta": true,
@@ -649,6 +660,28 @@
     "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/peanut_war.mp4",
     "title": "TheBurntPeanut declares war in Rob Run 😤 #Shorts",
     "desc": "\"You know what? I should go raid these guys!\"\nClip from TheBurntPeanut's stream on Twitch: twitch.tv/theburntpeanut\n#Shorts #TwitchClips #TheBurntPeanut",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
+    "id": "caseoh_bathroom_scare",
+    "streamer": "caseoh_",
+    "gta": false,
+    "file": "queue/caseoh_bathroom_scare.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/caseoh_bathroom_scare.mp4",
+    "title": "CaseOh hears someone in the bathroom with him 😳 #Shorts",
+    "desc": "\"Did y'all just hear that?\"\nClip from CaseOh's stream on Twitch: twitch.tv/caseoh_\n#Shorts #TwitchClips #CaseOh #Horror",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
+    "id": "xqc_tazed",
+    "streamer": "xqc",
+    "gta": true,
+    "file": "queue/xqc_tazed.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/xqc_tazed.mp4",
+    "title": "xQc gets TAZED by the cops in GTA 6 😭 #Shorts",
+    "desc": "\"I haven't gotten caught in, like, ever.\"\nClip from xQc's stream on Twitch: twitch.tv/xqc\n#Shorts #TwitchClips #xQc #GTA6 #GTAVI",
     "posted": null,
     "youtube_id": null
   }
