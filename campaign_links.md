@@ -39,6 +39,7 @@ https://youtube.com/shorts/DgswzIWgqaM   Kai Cenat steals a car and BEGS them no
 https://youtube.com/shorts/eh4KAAYpEuo   Kai Cenat went the WRONG WAY in GTA 6 💀 (2026-12-06)
 https://youtube.com/shorts/mp6vQxppZac   Kai Cenat jumped off a bridge to escape the cops in GTA 6 😭 (2026-12-07)
 https://youtube.com/shorts/6FM1JZ5J-T4   Kai Cenat watches Jason and Lucia's big moment in GTA 6 (2026-12-07)
+https://youtube.com/shorts/Pex6lNMrz0k   Kai Cenat hits $290,000 in GTA 6 and gets GREEDY 😭 (2026-12-08)
 
 ## StableRonaldo / CORE pools
 https://youtube.com/shorts/owdyTowxYWQ   StableRonaldo gives him ONE kick "so he feels the pain" 💀 (2026-11-28)
@@ -48,6 +49,7 @@ https://youtube.com/shorts/bfAvXsrdDDM   StableRonaldo beats up Neon in GTA 6 �
 https://youtube.com/shorts/XrL0uP0phfE   JasonTheWeen backed into StableRonaldo's Porsche 😭 (2026-11-30)
 https://youtube.com/shorts/Cv9fc8avIks   StableRonaldo could NOT get up 😭 (2026-12-02)
 https://youtube.com/shorts/shuDy0fveH8   StableRonaldo spots a wide body Ferrari and loses it 🏎️ (2026-12-04)
+https://youtube.com/shorts/LaorDZpTfp8   StableRonaldo jumps into the new Fortnite season (2026-12-08)
 
 ## No campaign yet (CaseOh, xQc, Peanut)
 https://youtube.com/shorts/_6JNwP_8nbY   CaseOh finds out what Kyle has been up to in GTA 6 💀 (2026-11-28)
@@ -60,3 +62,6 @@ https://youtube.com/shorts/e5QEHdyRnbU   xQc says GTA 6's world won't be matched
 https://youtube.com/shorts/sjfR2x82ey4   xQc explains the GTA 6 endings (2026-11-30)
 https://youtube.com/shorts/1RrvIDuSx4g   TheBurntPeanut was BEGGING 😭 GTA 6 (2026-12-07)
 https://youtube.com/shorts/K0T63ofPa5k   TheBurntPeanut needs a new wife in GTA 6 💀 (2026-12-07)
+https://youtube.com/shorts/5b2IMUpyiBM   CaseOh didn't know GTA 6 came out 😭 (2026-12-08)
+https://youtube.com/shorts/iFg5pBx-foQ   CaseOh compares GTA 6 to Red Dead 2 🤔 (2026-12-08)
+https://youtube.com/shorts/nykY-wOJ974   TheBurntPeanut barely survives in Rob Run 😭 (2026-12-08)
