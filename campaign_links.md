@@ -16,6 +16,7 @@ https://youtube.com/shorts/-YZsGongOo0   Lacy reveals Agers' $180,000 deal 😳 
 https://youtube.com/shorts/FApbNjF-cyI   Lacy goes OFF about the NFL coach 😭 (2026-12-04)
 https://youtube.com/shorts/Klc7prIl6Gw   A bird took down Lacy's plane in GTA 6 😭 (2026-12-06)
 https://youtube.com/shorts/GOIvxx8BG3U   Does Lucia survive this? Lacy panics in GTA 6 😭 (2026-12-07)
+https://youtube.com/shorts/e-1u0ryfUN0   Lacy says all of CORE is pulling up to the Gentle Monster pop-up (2026-12-09)
 
 ## Kai Cenat GTA 6 pool (looks closed, check before submitting)
 https://youtube.com/shorts/5PRUtILu_3w   Kai Cenat had NO idea who did this in GTA 6 😭 (2026-11-27)
@@ -40,6 +41,7 @@ https://youtube.com/shorts/eh4KAAYpEuo   Kai Cenat went the WRONG WAY in GTA 6 �
 https://youtube.com/shorts/mp6vQxppZac   Kai Cenat jumped off a bridge to escape the cops in GTA 6 😭 (2026-12-07)
 https://youtube.com/shorts/6FM1JZ5J-T4   Kai Cenat watches Jason and Lucia's big moment in GTA 6 (2026-12-07)
 https://youtube.com/shorts/Pex6lNMrz0k   Kai Cenat hits $290,000 in GTA 6 and gets GREEDY 😭 (2026-12-08)
+https://youtube.com/shorts/vwXfmJSyUw0   Kai Cenat fails his FIRST mission in GTA 6 😭 (2026-12-09)
 
 ## StableRonaldo / CORE pools
 https://youtube.com/shorts/owdyTowxYWQ   StableRonaldo gives him ONE kick "so he feels the pain" 💀 (2026-11-28)
@@ -50,6 +52,7 @@ https://youtube.com/shorts/XrL0uP0phfE   JasonTheWeen backed into StableRonaldo'
 https://youtube.com/shorts/Cv9fc8avIks   StableRonaldo could NOT get up 😭 (2026-12-02)
 https://youtube.com/shorts/shuDy0fveH8   StableRonaldo spots a wide body Ferrari and loses it 🏎️ (2026-12-04)
 https://youtube.com/shorts/LaorDZpTfp8   StableRonaldo jumps into the new Fortnite season (2026-12-08)
+https://youtube.com/shorts/i9z1aSMNGb8   StableRonaldo got paid to carry them in Fortnite 😭 (2026-12-09)
 
 ## No campaign yet (CaseOh, xQc, Peanut)
 https://youtube.com/shorts/_6JNwP_8nbY   CaseOh finds out what Kyle has been up to in GTA 6 💀 (2026-11-28)
@@ -65,3 +68,5 @@ https://youtube.com/shorts/K0T63ofPa5k   TheBurntPeanut needs a new wife in GTA 
 https://youtube.com/shorts/5b2IMUpyiBM   CaseOh didn't know GTA 6 came out 😭 (2026-12-08)
 https://youtube.com/shorts/iFg5pBx-foQ   CaseOh compares GTA 6 to Red Dead 2 🤔 (2026-12-08)
 https://youtube.com/shorts/nykY-wOJ974   TheBurntPeanut barely survives in Rob Run 😭 (2026-12-08)
+https://youtube.com/shorts/z45XXhIY4v4   CaseOh's bridge countdown backfired in GTA 6 💀 (2026-12-09)
+https://youtube.com/shorts/mMS-hGbl3is   xQc shows off his $50,000 Muay Thai training in GTA 6 💀 (2026-12-09)
