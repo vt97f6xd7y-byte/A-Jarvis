@@ -17,6 +17,7 @@ https://youtube.com/shorts/FApbNjF-cyI   Lacy goes OFF about the NFL coach 😭 
 https://youtube.com/shorts/Klc7prIl6Gw   A bird took down Lacy's plane in GTA 6 😭 (2026-12-06)
 https://youtube.com/shorts/GOIvxx8BG3U   Does Lucia survive this? Lacy panics in GTA 6 😭 (2026-12-07)
 https://youtube.com/shorts/e-1u0ryfUN0   Lacy says all of CORE is pulling up to the Gentle Monster pop-up (2026-12-09)
+https://youtube.com/shorts/qLuKra8IqNk   Braeden went down on Lacy's ride out 😳 (2026-12-10)
 
 ## Kai Cenat GTA 6 pool (looks closed, check before submitting)
 https://youtube.com/shorts/5PRUtILu_3w   Kai Cenat had NO idea who did this in GTA 6 😭 (2026-11-27)
@@ -42,6 +43,7 @@ https://youtube.com/shorts/mp6vQxppZac   Kai Cenat jumped off a bridge to escape
 https://youtube.com/shorts/6FM1JZ5J-T4   Kai Cenat watches Jason and Lucia's big moment in GTA 6 (2026-12-07)
 https://youtube.com/shorts/Pex6lNMrz0k   Kai Cenat hits $290,000 in GTA 6 and gets GREEDY 😭 (2026-12-08)
 https://youtube.com/shorts/vwXfmJSyUw0   Kai Cenat fails his FIRST mission in GTA 6 😭 (2026-12-09)
+https://youtube.com/shorts/17Yckf6oaaU   Kai Cenat thanks Marvel and teases a HUGE announcement (2026-12-10)
 
 ## StableRonaldo / CORE pools
 https://youtube.com/shorts/owdyTowxYWQ   StableRonaldo gives him ONE kick "so he feels the pain" 💀 (2026-11-28)
@@ -70,3 +72,6 @@ https://youtube.com/shorts/iFg5pBx-foQ   CaseOh compares GTA 6 to Red Dead 2 �
 https://youtube.com/shorts/nykY-wOJ974   TheBurntPeanut barely survives in Rob Run 😭 (2026-12-08)
 https://youtube.com/shorts/z45XXhIY4v4   CaseOh's bridge countdown backfired in GTA 6 💀 (2026-12-09)
 https://youtube.com/shorts/mMS-hGbl3is   xQc shows off his $50,000 Muay Thai training in GTA 6 💀 (2026-12-09)
+https://youtube.com/shorts/vykfr2ZSxiE   xQc was SO confident in the helicopter... GTA 6 😭 (2026-12-10)
+https://youtube.com/shorts/Mtg79uulbo4   The cops took $6 million from TheBurntPeanut 😭 (2026-12-10)
+https://youtube.com/shorts/ZsOUVIBJIiU   CaseOh's Spotify Wrapped top songs are NOT normal 😭 (2026-12-10)
