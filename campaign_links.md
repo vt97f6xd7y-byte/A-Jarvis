@@ -18,6 +18,7 @@ https://youtube.com/shorts/Klc7prIl6Gw   A bird took down Lacy's plane in GTA 6 
 https://youtube.com/shorts/GOIvxx8BG3U   Does Lucia survive this? Lacy panics in GTA 6 😭 (2026-12-07)
 https://youtube.com/shorts/e-1u0ryfUN0   Lacy says all of CORE is pulling up to the Gentle Monster pop-up (2026-12-09)
 https://youtube.com/shorts/qLuKra8IqNk   Braeden went down on Lacy's ride out 😳 (2026-12-10)
+https://youtube.com/shorts/ObMKaRnOBz0   Lacy got stopped by the cops in GTA 6 for NOTHING 😭 (2026-12-11)
 
 ## Kai Cenat GTA 6 pool (looks closed, check before submitting)
 https://youtube.com/shorts/5PRUtILu_3w   Kai Cenat had NO idea who did this in GTA 6 😭 (2026-11-27)
@@ -55,6 +56,7 @@ https://youtube.com/shorts/Cv9fc8avIks   StableRonaldo could NOT get up 😭 (20
 https://youtube.com/shorts/shuDy0fveH8   StableRonaldo spots a wide body Ferrari and loses it 🏎️ (2026-12-04)
 https://youtube.com/shorts/LaorDZpTfp8   StableRonaldo jumps into the new Fortnite season (2026-12-08)
 https://youtube.com/shorts/i9z1aSMNGb8   StableRonaldo got paid to carry them in Fortnite 😭 (2026-12-09)
+https://youtube.com/shorts/GFCNsEWMzlM   StableRonaldo reacts to Kai Cenat's $125 MILLION deal 🤯 (2026-12-11)
 
 ## No campaign yet (CaseOh, xQc, Peanut)
 https://youtube.com/shorts/_6JNwP_8nbY   CaseOh finds out what Kyle has been up to in GTA 6 💀 (2026-11-28)
@@ -75,3 +77,6 @@ https://youtube.com/shorts/mMS-hGbl3is   xQc shows off his $50,000 Muay Thai tra
 https://youtube.com/shorts/vykfr2ZSxiE   xQc was SO confident in the helicopter... GTA 6 😭 (2026-12-10)
 https://youtube.com/shorts/Mtg79uulbo4   The cops took $6 million from TheBurntPeanut 😭 (2026-12-10)
 https://youtube.com/shorts/ZsOUVIBJIiU   CaseOh's Spotify Wrapped top songs are NOT normal 😭 (2026-12-10)
+https://youtube.com/shorts/9tyn_OHmIOM   xQc has a message for cheaters 😤 (2026-12-11)
+https://youtube.com/shorts/vnZhVITpzTk   xQc's GTA 6 propeller fight got WILD 😳 (2026-12-11)
+https://youtube.com/shorts/im6wUw0QsVo   TheBurntPeanut declares war in Rob Run 😤 (2026-12-11)
