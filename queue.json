@@ -763,6 +763,17 @@
     "youtube_id": "im6wUw0QsVo"
   },
   {
+    "id": "lacy_satoshi",
+    "streamer": "lacy",
+    "gta": false,
+    "file": "queue/lacy_satoshi.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/lacy_satoshi.mp4",
+    "title": "Lacy says he knows who Satoshi is 🤔 #Shorts",
+    "desc": "\"I will be revealing his identity on stream.\"\nClip from Lacy's stream on Twitch: twitch.tv/lacy\n#Shorts #TwitchClips #Lacy #Bitcoin",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
     "id": "ronaldo_gta_fall",
     "streamer": "stableronaldo",
     "gta": true,
@@ -880,6 +891,17 @@
     "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/caseoh_daisy_song.mp4",
     "title": "CaseOh started singing mid game 🎶 #Shorts",
     "desc": "\"I don't know the rest of the words.\"\nClip from CaseOh's stream on Twitch: twitch.tv/caseoh_\n#Shorts #TwitchClips #CaseOh",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
+    "id": "caseoh_pizza_kid",
+    "streamer": "caseoh_",
+    "gta": false,
+    "file": "queue/caseoh_pizza_kid.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/caseoh_pizza_kid.mp4",
+    "title": "CaseOh's pizza game thought a grown man was a kid 😭 #Shorts",
+    "desc": "\"Ma'am, that is a 35-year-old man.\"\nClip from CaseOh's stream on Twitch: twitch.tv/caseoh_\n#Shorts #TwitchClips #CaseOh",
     "posted": null,
     "youtube_id": null
   }
