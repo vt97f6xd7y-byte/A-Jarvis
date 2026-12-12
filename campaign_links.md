@@ -19,6 +19,7 @@ https://youtube.com/shorts/GOIvxx8BG3U   Does Lucia survive this? Lacy panics in
 https://youtube.com/shorts/e-1u0ryfUN0   Lacy says all of CORE is pulling up to the Gentle Monster pop-up (2026-12-09)
 https://youtube.com/shorts/qLuKra8IqNk   Braeden went down on Lacy's ride out 😳 (2026-12-10)
 https://youtube.com/shorts/ObMKaRnOBz0   Lacy got stopped by the cops in GTA 6 for NOTHING 😭 (2026-12-11)
+https://youtube.com/shorts/SxYrYrlrm64   Lacy says he knows who Satoshi is 🤔 (2026-12-12)
 
 ## Kai Cenat GTA 6 pool (looks closed, check before submitting)
 https://youtube.com/shorts/5PRUtILu_3w   Kai Cenat had NO idea who did this in GTA 6 😭 (2026-11-27)
@@ -45,6 +46,7 @@ https://youtube.com/shorts/6FM1JZ5J-T4   Kai Cenat watches Jason and Lucia's big
 https://youtube.com/shorts/Pex6lNMrz0k   Kai Cenat hits $290,000 in GTA 6 and gets GREEDY 😭 (2026-12-08)
 https://youtube.com/shorts/vwXfmJSyUw0   Kai Cenat fails his FIRST mission in GTA 6 😭 (2026-12-09)
 https://youtube.com/shorts/17Yckf6oaaU   Kai Cenat thanks Marvel and teases a HUGE announcement (2026-12-10)
+https://youtube.com/shorts/kEDn2yET2Ts   Kai Cenat broke glass for his Marvel thumbnail 🔥 (2026-12-12)
 
 ## StableRonaldo / CORE pools
 https://youtube.com/shorts/owdyTowxYWQ   StableRonaldo gives him ONE kick "so he feels the pain" 💀 (2026-11-28)
@@ -57,6 +59,7 @@ https://youtube.com/shorts/shuDy0fveH8   StableRonaldo spots a wide body Ferrari
 https://youtube.com/shorts/LaorDZpTfp8   StableRonaldo jumps into the new Fortnite season (2026-12-08)
 https://youtube.com/shorts/i9z1aSMNGb8   StableRonaldo got paid to carry them in Fortnite 😭 (2026-12-09)
 https://youtube.com/shorts/GFCNsEWMzlM   StableRonaldo reacts to Kai Cenat's $125 MILLION deal 🤯 (2026-12-11)
+https://youtube.com/shorts/QfXmZQDw2_o   StableRonaldo was NOT ready for this GTA 6 moment 😱 (2026-12-12)
 
 ## No campaign yet (CaseOh, xQc, Peanut)
 https://youtube.com/shorts/_6JNwP_8nbY   CaseOh finds out what Kyle has been up to in GTA 6 💀 (2026-11-28)
@@ -80,3 +83,5 @@ https://youtube.com/shorts/ZsOUVIBJIiU   CaseOh's Spotify Wrapped top songs are 
 https://youtube.com/shorts/9tyn_OHmIOM   xQc has a message for cheaters 😤 (2026-12-11)
 https://youtube.com/shorts/vnZhVITpzTk   xQc's GTA 6 propeller fight got WILD 😳 (2026-12-11)
 https://youtube.com/shorts/im6wUw0QsVo   TheBurntPeanut declares war in Rob Run 😤 (2026-12-11)
+https://youtube.com/shorts/O9CQTbPTmDo   CaseOh hears someone in the bathroom with him 😳 (2026-12-12)
+https://youtube.com/shorts/LYp_IdL7MZM   xQc gets TAZED by the cops in GTA 6 😭 (2026-12-12)
