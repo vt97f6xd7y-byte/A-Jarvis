@@ -47,6 +47,7 @@ https://youtube.com/shorts/Pex6lNMrz0k   Kai Cenat hits $290,000 in GTA 6 and ge
 https://youtube.com/shorts/vwXfmJSyUw0   Kai Cenat fails his FIRST mission in GTA 6 😭 (2026-12-09)
 https://youtube.com/shorts/17Yckf6oaaU   Kai Cenat thanks Marvel and teases a HUGE announcement (2026-12-10)
 https://youtube.com/shorts/kEDn2yET2Ts   Kai Cenat broke glass for his Marvel thumbnail 🔥 (2026-12-12)
+https://youtube.com/shorts/dLClS9y_Gqc   Robert Downey Jr almost ended Kai Cenat's stream 😭 (2026-12-13)
 
 ## StableRonaldo / CORE pools
 https://youtube.com/shorts/owdyTowxYWQ   StableRonaldo gives him ONE kick "so he feels the pain" 💀 (2026-11-28)
@@ -85,3 +86,7 @@ https://youtube.com/shorts/vnZhVITpzTk   xQc's GTA 6 propeller fight got WILD �
 https://youtube.com/shorts/im6wUw0QsVo   TheBurntPeanut declares war in Rob Run 😤 (2026-12-11)
 https://youtube.com/shorts/O9CQTbPTmDo   CaseOh hears someone in the bathroom with him 😳 (2026-12-12)
 https://youtube.com/shorts/LYp_IdL7MZM   xQc gets TAZED by the cops in GTA 6 😭 (2026-12-12)
+https://youtube.com/shorts/geWuwK4_k-8   CaseOh ran over a deer at 60 in GTA 6 💀 (2026-12-13)
+https://youtube.com/shorts/B5cJOOWiIk0   A cow ruined xQc's police chase in GTA 6 😭 (2026-12-13)
+https://youtube.com/shorts/gok_Zc6x0lc   CaseOh feels TERRIBLE about the deer in GTA 6 😭 (2026-12-13)
+https://youtube.com/shorts/U2IeoEz9Lro   xQc goes on a full rampage in GTA 6 💀 (2026-12-13)
