@@ -873,6 +873,17 @@
     "youtube_id": "U2IeoEz9Lro"
   },
   {
+    "id": "kai_chrome_watch",
+    "streamer": "kaicenat",
+    "gta": false,
+    "file": "queue/kai_chrome_watch.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/kai_chrome_watch.mp4",
+    "title": "Kai Cenat got gifted a CHROME watch ⌚😳 #Shorts",
+    "desc": "\"That's a big chrome, bro.\"\nClip from Kai Cenat's stream on Twitch: twitch.tv/kaicenat\n#Shorts #TwitchClips #KaiCenat #IRL",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
     "id": "lacy_flight_scared",
     "streamer": "lacy",
     "gta": false,
@@ -1034,6 +1045,17 @@
     "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/caseoh_dad_chase.mp4",
     "title": "CaseOh tried to outrun his DAD in a horror game 😱 #Shorts",
     "desc": "\"There's no way he can catch me.\"\nClip from CaseOh's stream on Twitch: twitch.tv/caseoh_\n#Shorts #TwitchClips #CaseOh #HorrorGame",
+    "posted": null,
+    "youtube_id": null
+  },
+  {
+    "id": "caseoh_gta6_aura",
+    "streamer": "caseoh_",
+    "gta": true,
+    "file": "queue/caseoh_gta6_aura.mp4",
+    "url": "https://raw.githubusercontent.com/vt97f6xd7y-byte/clipsbank-media/claude/media/queue/caseoh_gta6_aura.mp4",
+    "title": "CaseOh caught Jason aura farming in GTA 6 😭 #Shorts",
+    "desc": "\"I go to the restroom, come back, and he's aura farming.\"\nClip from CaseOh's stream on Twitch: twitch.tv/caseoh_\n#Shorts #TwitchClips #CaseOh #GTA6 #GTAVI",
     "posted": null,
     "youtube_id": null
   }
